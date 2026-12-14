@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.8516,
+  "model_version": "build-1",
+  "trained_on_batch": "none",
+  "gpus": 2,
+  "train_minutes": 69.9,
+  "student_id": "FA23-BCS-026"
+}
